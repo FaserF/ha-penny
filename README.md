@@ -2,10 +2,12 @@
   <h1>PENNY (for Home Assistant) 🛒</h1>
   <p><strong>A secure, robust Home Assistant integration for PENNY Germany. Fetches purchase history, digital receipts (eBons) and loyalty points with automatic PDF item parsing.</strong></p>
 
-  [![HACS Custom](https://img.shields.io/badge/HACS-Custom-orange.svg?style=for-the-badge)](https://hacs.xyz)
+<!-- ha-marketplace:exclude-start -->
+  [![Home Assistant Marketplace (fka HACS) Custom](https://img.shields.io/badge/HACS-Custom-orange.svg?style=for-the-badge)](https://hacs.xyz)
   [![Downloads (Current release)](https://img.shields.io/github/downloads/FaserF/ha-penny/latest/penny.zip?label=Downloads%20(Current%20release)&style=for-the-badge)](https://github.com/FaserF/ha-penny/releases)
   [![GitHub Release](https://img.shields.io/github/v/release/FaserF/ha-penny?style=for-the-badge)](https://github.com/FaserF/ha-penny/releases)
   [![License](https://img.shields.io/github/license/FaserF/ha-penny?style=for-the-badge)](LICENSE)
+<!-- ha-marketplace:exclude-end -->
 </div>
 
 ---
@@ -108,11 +110,12 @@ Check out our full collection of Home Assistant supermarket integrations and the
 
 ---
 
+<!-- ha-marketplace:exclude-start -->
 ## 📦 Installation
 
-### HACS (Recommended)
+### Home Assistant Marketplace (fka HACS) (Recommended)
 
-1. Open HACS in Home Assistant.
+1. Open Home Assistant Marketplace (fka HACS) in Home Assistant.
 2. Click on the three dots in the top right corner and select **Custom repositories**.
 3. Add `FaserF/ha-penny` with category **Integration**.
 4. Search for "PENNY".
@@ -127,6 +130,7 @@ Check out our full collection of Home Assistant supermarket integrations and the
 3. Restart Home Assistant.
 
 ---
+<!-- ha-marketplace:exclude-end -->
 
 ## ⚙️ Configuration
 

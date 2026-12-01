@@ -1,6 +1,9 @@
 {
   "domain": "penny",
   "name": "PENNY",
+  "categories": [
+    "productivity_information.shopping_groceries"
+  ],
   "codeowners": [
     "@FaserF"
   ],
@@ -8,10 +11,10 @@
   "documentation": "https://github.com/FaserF/ha-penny",
   "iot_class": "cloud_polling",
   "issue_tracker": "https://github.com/FaserF/ha-penny/issues",
+  "quality_scale": "platinum",
   "requirements": [
     "curl_cffi>=0.16.3",
     "pypdf>=6.18.1"
   ],
-  "version": "0.1.2-dev0",
-  "quality_scale": "platinum"
+  "version": "0.1.2-dev0"
 }
