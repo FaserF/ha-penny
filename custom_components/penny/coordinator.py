@@ -11,6 +11,7 @@ Handles:
 from __future__ import annotations
 
 import asyncio
+import inspect
 import logging
 import random
 import time
@@ -43,6 +44,24 @@ from .const import (
 )
 
 _LOGGER = logging.getLogger(__name__)
+
+_SUPPORTS_ISSUE_CONFIG_ENTRY_ID = (
+    "config_entry_id" in inspect.signature(ir.async_create_issue).parameters
+)
+
+
+def _async_create_issue(
+    hass: HomeAssistant,
+    domain: str,
+    issue_id: str,
+    *,
+    config_entry_id: str | None = None,
+    **kwargs: Any,
+) -> None:
+    """Create a repair issue compatible with HA versions before and after 2026.12."""
+    if _SUPPORTS_ISSUE_CONFIG_ENTRY_ID and config_entry_id is not None:
+        kwargs["config_entry_id"] = config_entry_id
+    ir.async_create_issue(hass, domain, issue_id, **kwargs)
 
 
 class PennyDataUpdateCoordinator(DataUpdateCoordinator):
@@ -230,11 +249,13 @@ class PennyDataUpdateCoordinator(DataUpdateCoordinator):
                 and (dt_util.now() - self._last_success) > timedelta(hours=24)
                 and not self._issue_created
             ):
-                ir.async_create_issue(
+                _async_create_issue(
                     self.hass,
                     DOMAIN,
                     ISSUE_ID_CONNECTION,
-                    config_entry_id=self.config_entry.entry_id if self.config_entry else None,
+                    config_entry_id=self.config_entry.entry_id
+                    if self.config_entry
+                    else None,
                     is_fixable=False,
                     severity=ir.IssueSeverity.WARNING,
                     translation_key="connection_error",
@@ -244,11 +265,13 @@ class PennyDataUpdateCoordinator(DataUpdateCoordinator):
 
             # Auth-expired: create repair issue and raise
             if isinstance(err, AuthExpiredError) or "401" in str(err):
-                ir.async_create_issue(
+                _async_create_issue(
                     self.hass,
                     DOMAIN,
                     ISSUE_ID_AUTH,
-                    config_entry_id=self.config_entry.entry_id if self.config_entry else None,
+                    config_entry_id=self.config_entry.entry_id
+                    if self.config_entry
+                    else None,
                     is_fixable=False,
                     severity=ir.IssueSeverity.ERROR,
                     translation_key="auth_expired",
