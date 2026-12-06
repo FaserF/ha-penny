@@ -76,6 +76,7 @@ Check out our full collection of Home Assistant supermarket integrations and the
 
 > [!NOTE]
 > **No Web Scraping Policy & Official API Boundaries:**
+>
 > - **Digital Receipts & Account Data:** PENNY provides official, authenticated REST APIs (`api.penny.de`) for eBons, customer accounts, and loyalty points.
 > - **Store Catalog:** PENNY provides an official public REST API (`.rest/market`) for all store metadata and brochure links.
 > - **Weekly Offer Product Lists:** Unlike REWE (`ha-rewe`) and Lidl (`ha-lidl`), **PENNY does not operate a public REST API providing individual weekly offer product items**. In both the official PENNY mobile app and website, weekly flyers are rendered exclusively through an embedded third-party reader (Blätterkatalog). To maintain high reliability and adhere to a strict **API-only (no web scraping)** design, this integration does not parse third-party brochure markup into individual item sensors.
@@ -106,7 +107,6 @@ Check out our full collection of Home Assistant supermarket integrations and the
 | :--- | :--- | :--- |
 | **Home Assistant Green & Offizielle Smart-Home-Hardware** | Empfohlene Hardware-Basis für lokale Home Assistant Integrationen | [Offizielle Geräte-Seite →](https://fabiseitz.de/go/ha-hardware) |
 | **Home Assistant Connect ZBT-1 (Zigbee / Thread)** | Lokales Zigbee2MQTT, ZHA & Matter-over-Thread Funknetz | [Offizielle Geräte-Seite →](https://fabiseitz.de/go/ha-zigbee) |
-
 
 ---
 
