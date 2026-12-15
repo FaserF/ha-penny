@@ -6,9 +6,7 @@ import logging
 from typing import Any
 
 from homeassistant import config_entries, core
-from homeassistant.exceptions import ConfigEntryNotReady
 from homeassistant.helpers import config_validation as cv
-from homeassistant.helpers.update_coordinator import UpdateFailed
 
 from .const import DOMAIN, PLATFORMS
 from .coordinator import PennyDataUpdateCoordinator
@@ -39,21 +37,14 @@ async def async_setup_entry(
 
     hass.data[DOMAIN][entry.entry_id] = coordinator
 
-    try:
-        await coordinator.async_config_entry_first_refresh()
-    except UpdateFailed as err:
-        if not coordinator.data:
-            raise ConfigEntryNotReady(
-                f"Cannot connect to PENNY API for reweId {coordinator.rewe_id}: {err}"
-            ) from err
-        _LOGGER.warning(
-            "Initial PENNY update failed for reweId %s, using cached data. Error: %s",
-            coordinator.rewe_id,
-            err,
-        )
-
     entry.async_on_unload(entry.add_update_listener(_async_update_options))
     await hass.config_entries.async_forward_entry_setups(entry, PLATFORMS)
+
+    entry.async_create_background_task(
+        hass,
+        coordinator.async_refresh(),
+        f"{DOMAIN}_first_refresh_{entry.entry_id}",
+    )
 
     _LOGGER.debug("PENNY entry %s set up successfully", entry.entry_id)
     return True

@@ -3,7 +3,7 @@
   <p><strong>A secure, robust Home Assistant integration for PENNY Germany. Fetches purchase history, digital receipts (eBons) and loyalty points with automatic PDF item parsing.</strong></p>
 
 <!-- ha-marketplace:exclude-start -->
-  [![HACS Custom](https://img.shields.io/badge/HACS-Custom-orange.svg?style=for-the-badge)](https://hacs.xyz)
+  [![Home Assistant Marketplace (fka HACS) Custom](https://img.shields.io/badge/HACS-Custom-orange.svg?style=for-the-badge)](https://hacs.xyz)
   [![Downloads (Current release)](https://img.shields.io/github/downloads/FaserF/ha-penny/latest/penny.zip?label=Downloads%20(Current%20release)&style=for-the-badge)](https://github.com/FaserF/ha-penny/releases)
   [![GitHub Release](https://img.shields.io/github/v/release/FaserF/ha-penny?style=for-the-badge)](https://github.com/FaserF/ha-penny/releases)
   [![License](https://img.shields.io/github/license/FaserF/ha-penny?style=for-the-badge)](LICENSE)
@@ -76,6 +76,7 @@ Check out our full collection of Home Assistant supermarket integrations and the
 
 > [!NOTE]
 > **No Web Scraping Policy & Official API Boundaries:**
+>
 > - **Digital Receipts & Account Data:** PENNY provides official, authenticated REST APIs (`api.penny.de`) for eBons, customer accounts, and loyalty points.
 > - **Store Catalog:** PENNY provides an official public REST API (`.rest/market`) for all store metadata and brochure links.
 > - **Weekly Offer Product Lists:** Unlike REWE (`ha-rewe`) and Lidl (`ha-lidl`), **PENNY does not operate a public REST API providing individual weekly offer product items**. In both the official PENNY mobile app and website, weekly flyers are rendered exclusively through an embedded third-party reader (Blätterkatalog). To maintain high reliability and adhere to a strict **API-only (no web scraping)** design, this integration does not parse third-party brochure markup into individual item sensors.
@@ -107,14 +108,14 @@ Check out our full collection of Home Assistant supermarket integrations and the
 | **Home Assistant Green & Offizielle Smart-Home-Hardware** | Empfohlene Hardware-Basis für lokale Home Assistant Integrationen | [Offizielle Geräte-Seite →](https://fabiseitz.de/go/ha-hardware) |
 | **Home Assistant Connect ZBT-1 (Zigbee / Thread)** | Lokales Zigbee2MQTT, ZHA & Matter-over-Thread Funknetz | [Offizielle Geräte-Seite →](https://fabiseitz.de/go/ha-zigbee) |
 
-
 ---
 
+<!-- ha-marketplace:exclude-start -->
 ## 📦 Installation
 
-### HACS (Recommended)
+### Home Assistant Marketplace (fka HACS) (Recommended)
 
-1. Open HACS in Home Assistant.
+1. Open Home Assistant Marketplace (fka HACS) in Home Assistant.
 2. Click on the three dots in the top right corner and select **Custom repositories**.
 3. Add `FaserF/ha-penny` with category **Integration**.
 4. Search for "PENNY".
@@ -129,6 +130,7 @@ Check out our full collection of Home Assistant supermarket integrations and the
 3. Restart Home Assistant.
 
 ---
+<!-- ha-marketplace:exclude-end -->
 
 ## ⚙️ Configuration
 
