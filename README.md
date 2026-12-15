@@ -2,10 +2,12 @@
   <h1>PENNY (for Home Assistant) 🛒</h1>
   <p><strong>A secure, robust Home Assistant integration for PENNY Germany. Fetches purchase history, digital receipts (eBons) and loyalty points with automatic PDF item parsing.</strong></p>
 
+<!-- ha-marketplace:exclude-start -->
   [![HACS Custom](https://img.shields.io/badge/HACS-Custom-orange.svg?style=for-the-badge)](https://hacs.xyz)
   [![Downloads (Current release)](https://img.shields.io/github/downloads/FaserF/ha-penny/latest/penny.zip?label=Downloads%20(Current%20release)&style=for-the-badge)](https://github.com/FaserF/ha-penny/releases)
   [![GitHub Release](https://img.shields.io/github/v/release/FaserF/ha-penny?style=for-the-badge)](https://github.com/FaserF/ha-penny/releases)
   [![License](https://img.shields.io/github/license/FaserF/ha-penny?style=for-the-badge)](LICENSE)
+<!-- ha-marketplace:exclude-end -->
 </div>
 
 ---
