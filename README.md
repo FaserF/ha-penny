@@ -29,15 +29,6 @@
 
 ---
 
-## 🧭 Quick Links
-
-| | | | |
-| :--- | :--- | :--- | :--- |
-| [✨ Features](#-features) | [📦 Installation](#-installation) | [⚙️ Configuration](#️-configuration) | [🛠️ Options](#️-options-flow) |
-| [🧑‍💻 Development](#-development) | [💖 Credits](#-credits--acknowledgements) | [📄 License](#-license) | |
-
----
-
 ### 🛒 Supermarket Family & Deals Hub
 
 Check out our full collection of Home Assistant supermarket integrations and the multi-store aggregator:
@@ -101,21 +92,6 @@ Check out our full collection of Home Assistant supermarket integrations and the
 
 ---
 
-## ❤️ Support This Project
-
-> I maintain this integration in my **free time alongside my regular job**.
->
-> **This project is and will always remain 100% free.**
->
-> Donations are completely voluntary — but they help me stay motivated and dedicate more time to maintaining open-source tools!
-
-<div align="center">
-
-
-</div>
-
----
-
 ## 🔌 Recommended Hardware & Ecosystem Links
 
 | Device / Service | Integration Use Case | Link |
@@ -124,27 +100,6 @@ Check out our full collection of Home Assistant supermarket integrations and the
 | **Home Assistant Connect ZBT-1 (Zigbee / Thread)** | Lokales Zigbee2MQTT, ZHA & Matter-over-Thread Funknetz | [Offizielle Geräte-Seite →](https://fabiseitz.de/go/ha-zigbee) |
 
 ---
-
-<!-- ha-marketplace:exclude-start -->
-## 📦 Installation
-
-### Home Assistant Marketplace (fka HACS) (Recommended)
-
-1. Open Home Assistant Marketplace (fka HACS) in Home Assistant.
-2. Click on the three dots in the top right corner and select **Custom repositories**.
-3. Add `FaserF/ha-penny` with category **Integration**.
-4. Search for "PENNY".
-5. Install and restart Home Assistant.
-
-
-### Manual Installation
-
-1. Download the latest release zip file (`penny.zip`).
-2. Extract the `custom_components/penny` folder into your Home Assistant's `custom_components` directory.
-3. Restart Home Assistant.
-
----
-<!-- ha-marketplace:exclude-end -->
 
 ## ⚙️ Configuration
 
@@ -160,12 +115,6 @@ Check out our full collection of Home Assistant supermarket integrations and the
 - **Update Interval**: Adjust polling interval (1–24 hours).
 - **Receipt Item Filters**: Add custom keywords to track specific products in your receipts.
 - **Re-authenticate**: Refresh or re-link your PENNY account at any time.
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 <!-- readme:custom-end -->
 
 <!-- readme:install-start -->
