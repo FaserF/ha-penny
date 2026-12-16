@@ -23,6 +23,13 @@
         "data": {
           "redirect_url_or_code": "Redirect URL or Authorization Code"
         }
+      },
+      "privacy": {
+        "title": "Data Processing & Privacy",
+        "description": "**{integration_name}** — Transparency Summary:\n\n- **Data processed:** {data_scope}\n- **Destination:** {destination}\n- **Update frequency:** {frequency}\n- **Local storage:** {storage}",
+        "data": {
+          "privacy_accepted": "I understand and accept this data processing"
+        }
       }
     },
     "abort": {
@@ -36,7 +43,11 @@
       "invalid_code": "The pasted value does not contain a valid authorization code.",
       "state_mismatch": "Security check failed (state mismatch). Please start the setup again.",
       "token_exchange_failed": "Token exchange with PENNY failed. The code may have expired (codes are valid for ~60 s). Please try again.",
-      "cannot_decode_rewe_id": "Could not read your PENNY customer ID from the token. Please try again."
+      "cannot_decode_rewe_id": "Could not read your PENNY customer ID from the token. Please try again.",
+      "privacy_required": "Please confirm the data processing notice to continue.",
+      "cannot_connect": "Failed to connect. Please check host, network, or service availability.",
+      "invalid_auth": "Invalid authentication credentials.",
+      "unknown": "Unexpected error occurred."
     }
   },
   "options": {

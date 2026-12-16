@@ -55,6 +55,10 @@ async def test_config_flow_guest_mode(hass: HomeAssistant) -> None:
             result2["flow_id"],
             user_input={"store_key": "530027"},
         )
+        if result3.get("step_id") == "privacy":
+            result3 = await hass.config_entries.flow.async_configure(
+                result3["flow_id"], {"privacy_accepted": True}
+            )
         assert result3["type"] == "create_entry"
         assert "Delmenhorst" in result3["title"]
         assert result3["data"]["store_key"] == "530027"
@@ -149,6 +153,10 @@ async def test_config_flow_bare_code(hass: HomeAssistant) -> None:
         result3 = await hass.config_entries.flow.async_configure(
             result_oauth["flow_id"],
             user_input={"redirect_url_or_code": "BARE_CODE_NO_URL"},
+        )
+    if result3.get("step_id") == "privacy":
+        result3 = await hass.config_entries.flow.async_configure(
+            result3["flow_id"], {"privacy_accepted": True}
         )
     assert result3["type"] == "create_entry"
     assert result3["data"]["rewe_id"] == "11223344"

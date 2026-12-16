@@ -41,6 +41,7 @@ from .api import (
     decode_rewe_id,
     generate_pkce_pair,
 )
+from .config_flow_base import BaseConfigFlow, BaseOptionsFlow
 from .const import (
     CONF_ACCESS_TOKEN,
     CONF_ACCESS_TOKEN_EXPIRES_AT,
@@ -61,7 +62,7 @@ from .const import (
 _LOGGER = logging.getLogger(__name__)
 
 
-class PennyConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
+class PennyConfigFlow(BaseConfigFlow, domain=DOMAIN):
     """Handle a config flow for PENNY Weekly Offers & eBons."""
 
     VERSION = 1
@@ -152,7 +153,7 @@ class PennyConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
                     self._abort_if_unique_id_configured()
 
                     entry_data[CONF_REWE_ID] = unique_id
-                    return self.async_create_entry(title=title, data=entry_data)
+                    return await self.async_finish_with_privacy(title=title, data=entry_data)
 
                 # If login was requested, store selected data and proceed to OAuth step
                 self._selected_entry_data = entry_data
@@ -254,7 +255,7 @@ class PennyConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
                             entry_data[CONF_ACCESS_TOKEN_EXPIRES_AT] = expires_at
 
                             title = self._selected_title or f"PENNY ({rewe_id})"
-                            return self.async_create_entry(
+                            return await self.async_finish_with_privacy(
                                 title=title,
                                 data=entry_data,
                             )
@@ -283,7 +284,7 @@ class PennyConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
         return PennyOptionsFlowHandler(config_entry)
 
 
-class PennyOptionsFlowHandler(config_entries.OptionsFlow):
+class PennyOptionsFlowHandler(BaseOptionsFlow):
     """Handle options for PENNY eBons."""
 
     def __init__(self, config_entry: config_entries.ConfigEntry) -> None:
