@@ -19,5 +19,9 @@
     "curl_cffi>=0.16.3",
     "pypdf>=6.18.1"
   ],
-  "version": "0.1.2-dev0"
+  "version": "0.1.2-dev0",
+  "dependencies": [
+    "http",
+    "panel_custom"
+  ]
 }
