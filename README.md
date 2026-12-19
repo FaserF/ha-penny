@@ -1,5 +1,11 @@
 <!-- readme:header-start -->
-# ha-penny
+<!-- ha-marketplace:exclude-start -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=03a9f4&height=200&section=header&text=PENNY&fontSize=44&fontColor=ffffff&fontAlignY=40&desc=Home%20Assistant%20integration%20for%20PENNY%20Deutschland%3A%20track%20digital%20receipts%20%28eBons%29%20with%20P...&descAlignY=68&descSize=18" alt="PENNY Banner" width="100%">
+</p>
+<!-- ha-marketplace:exclude-end -->
+
+# PENNY
 
 <!-- ha-marketplace:exclude-start -->
 [![CI](https://github.com/FaserF/ha-penny/actions/workflows/ci.yml/badge.svg)](https://github.com/FaserF/ha-penny/actions/workflows/ci.yml)
@@ -8,15 +14,26 @@
 [![License](https://img.shields.io/github/license/FaserF/ha-penny.svg?style=flat-square)](LICENSE)
 [![Home Assistant Marketplace (fka HACS)](https://img.shields.io/badge/HA-Marketplace-blue.svg?style=flat-square)](https://my.home-assistant.io/redirect/marketplace_repository/?repository=FaserF/ha-penny&category=integration)
 [![Add to Home Assistant](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=penny)
+[![Documentation](https://img.shields.io/badge/docs-Astro_Starlight-blue.svg?style=flat-square)](https://faserf.github.io/ha-penny/)
 <!-- ha-marketplace:exclude-end -->
+
+Home Assistant integration for PENNY Deutschland: track digital receipts (eBons) with PDF item breakdown, loyalty points, store opening hours, and direct links to current & upcoming weekly brochures.
 
 ## 🧭 Quick Links
 
 | | | | |
 | :--- | :--- | :--- | :--- |
-| [📖 Repository](https://github.com/FaserF/ha-penny) | [✨ Features](#-features) | [📦 Installation](#-installation) | [🐛 Issues](https://github.com/FaserF/ha-penny/issues) |
-| [🛡️ Security](SECURITY.md) | [🤝 Contributing](#-contributing) | [❤️ Support](#-support-this-project) | [📄 License](#-license) |
+| [📖 Docs](https://faserf.github.io/ha-penny/) | [✨ Features](#-features) | [📦 Installation](#-installation) | [🐛 Issues](https://github.com/FaserF/ha-penny/issues) |
+| [🏠 All HA Projects](https://fabiseitz.de/ha) | [🤝 Contributing](#-contributing) | [❤️ Support](#-support-this-project) | [📄 License](#-license) |
 <!-- readme:header-end -->
+
+<!-- readme:docs-start -->
+## 📖 Documentation & Guides
+
+> Browse the interactive documentation UI at **[https://faserf.github.io/ha-penny/](https://faserf.github.io/ha-penny/)** — featuring full-text search, dark/light mode, configuration guides, and FAQ.
+
+[🛡️ Security](https://faserf.github.io/ha-penny/security/)
+<!-- readme:docs-end -->
 
 <!-- readme:custom-start -->
 <div align="center">
@@ -128,6 +145,8 @@ Check out our full collection of Home Assistant supermarket integrations and the
 3. Download the integration and restart Home Assistant.
 4. Add the integration via **Settings → Devices & Services → Add Integration** (`penny`).
 
+> 💡 **Browse all FaserF Home Assistant integrations & add-ons:** [https://fabiseitz.de/ha](https://fabiseitz.de/ha)
+
 <!-- ha-marketplace:exclude-end -->
 <!-- readme:install-end -->
 
@@ -142,6 +161,8 @@ Check out our full collection of Home Assistant supermarket integrations and the
 [![PayPal](https://img.shields.io/badge/Donate%20via-PayPal-%2300457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/FaserF)
 
 </div>
+
+More sponsorship options: [https://fabiseitz.de/sponsor.html](https://fabiseitz.de/sponsor.html)
 <!-- readme:support-end -->
 
 <!-- readme:footer-start -->

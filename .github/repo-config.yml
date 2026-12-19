@@ -27,3 +27,24 @@ frontend:
   mode: ha-panel
   panel:
     show_in_sidebar: false
+deprecated: false
+pages:
+  enabled: true
+sponsors:
+  enabled: true
+  github: FaserF
+  paypal: FaserF
+readme:
+  managed: true
+  owner: FaserF
+  repo_name: ha-penny
+  title: PENNY
+  tagline: 'Home Assistant integration for PENNY Deutschland: track digital receipts
+    (eBons) with PDF item breakdown, loyalty points, store opening hours, and direct
+    links to current & upcoming weekly brochures.'
+  docs_url: https://faserf.github.io/ha-penny/
+  banner:
+    mode: capsule
+  quick_links: true
+  show_support: true
+  show_agent_commands: true
