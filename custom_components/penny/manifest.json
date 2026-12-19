@@ -17,7 +17,8 @@
   "quality_scale": "platinum",
   "requirements": [
     "curl_cffi>=0.16.3",
-    "pypdf>=6.18.1"
+    "pypdf>=6.18.1",
+    "faserf-ha-templates@https://github.com/FaserF/repo-template/releases/download/v2.4.0/faserf_ha_templates-2.4.0-py3-none-any.whl"
   ],
   "version": "0.1.2-dev0",
   "dependencies": [
