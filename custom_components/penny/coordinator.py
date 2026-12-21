@@ -272,10 +272,15 @@ class PennyDataUpdateCoordinator(DataUpdateCoordinator):
                     config_entry_id=self.config_entry.entry_id
                     if self.config_entry
                     else None,
-                    is_fixable=False,
+                    is_fixable=True,
                     severity=ir.IssueSeverity.ERROR,
                     translation_key="auth_expired",
                     learn_more_url="https://github.com/FaserF/ha-penny/issues",
+                    data={
+                        "entry_id": self.config_entry.entry_id
+                        if self.config_entry
+                        else ""
+                    },
                 )
 
             err_str = str(err).lower()
